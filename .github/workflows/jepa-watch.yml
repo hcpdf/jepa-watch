@@ -1,0 +1,39 @@
+name: JEPA watch
+
+# 每 15 分钟巡检一次。GitHub 的 cron 是"尽力而为"，实际触发常有 5-20 分钟延迟。
+# 只有检测到进展才推送钉钉；没进展完全静默。
+on:
+  schedule:
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: jepa-watch
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 巡检 GitHub / HuggingFace / arXiv
+        env:
+          DINGTALK_TOKEN: ${{ secrets.DINGTALK_TOKEN }}
+        run: python3 watch/check.py
+
+      - name: 基线有变化则提交回仓库
+        run: |
+          if git diff --quiet -- watch/state.json; then
+            echo "基线无变化，不提交"
+            exit 0
+          fi
+          git config user.name  "jepa-watch-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add watch/state.json
+          git commit -m "state: baseline $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push

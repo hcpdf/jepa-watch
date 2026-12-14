@@ -1,0 +1,18 @@
+{
+  "seeded_at": "2026-12-14T06:18:00Z",
+  "note": "基线由 2026-12-14 14:16 (UTC+8) 实测数据建立，请勿手工改动 pushed_at 值",
+  "repos": {
+    "DavidSunok/CLEAR-LeWM": "2026-12-04T06:01:20Z",
+    "DavidSunok/DavidSunok": "2026-11-26T17:34:08Z",
+    "DavidSunok/DavidSunok.github.io": "2026-11-19T19:16:10Z",
+    "DavidSunok/G1_WholebodyVLA_SONIC_dh116s": "2026-06-17T06:26:55Z",
+    "DavidSunok/Junhan-LearningWay": "2026-10-04T15:26:40Z",
+    "DavidSunok/LangSplat": "2024-05-17T21:42:28Z",
+    "DavidSunok/Learning-Resource": "2024-04-04T06:55:59Z",
+    "DavidSunok/PGSR": "2024-12-25T07:54:39Z",
+    "DavidSunok/awesome-NeRF-and-3DGS-SLAM": "2025-03-24T10:49:46Z",
+    "DavidSunok/nerf-pytorch": "2024-07-25T10:27:44Z",
+    "DavidSunok/zjuthesis": "2025-12-08T05:41:41Z"
+  },
+  "arxiv_ids": []
+}
