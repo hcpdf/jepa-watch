@@ -1,5 +1,10 @@
 {
-  "seeded_at": "2026-12-14T06:18:00Z",
+  "arxiv_ids": [],
+  "hf_datasets": [],
+  "hf_models": [
+    "DavidSunok/SADL"
+  ],
+  "last_change": "2026-12-14T06:36:39Z",
   "note": "基线由 2026-12-14 14:16 (UTC+8) 实测数据建立，请勿手工改动 pushed_at 值",
   "repos": {
     "DavidSunok/CLEAR-LeWM": "2026-12-04T06:01:20Z",
@@ -14,5 +19,5 @@
     "DavidSunok/nerf-pytorch": "2024-07-25T10:27:44Z",
     "DavidSunok/zjuthesis": "2025-12-08T05:41:41Z"
   },
-  "arxiv_ids": []
+  "seeded_at": "2026-12-14T06:18:00Z"
 }
